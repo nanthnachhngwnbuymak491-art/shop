@@ -1,0 +1,151 @@
+/* ข้อ 3: เปลี่ยนสีพื้นหลังเว็บเป็นแนวสีดำหรูหรา (Dark Mode) */
+body {
+  background-color: #121212;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e0e0e0;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* ส่วนหัวข้อเว็บบอร์ดร้านค้า */
+.main-header {
+  text-align: center;
+  margin-bottom: 45px;
+  background-color: #1e1e1e;
+  color: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  border: 1px solid #333333;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.main-header h1 {
+  margin: 0 0 12px 0;
+  color: #fbbf24; /* ชื่อร้านค้าสีทองพรีเมียม */
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+.main-header p {
+  color: #a3a3a3;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* จัดเลย์เอาต์การ์ดสินค้า */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* ข้อ 4: เปลี่ยนสีการ์ดสินค้าเป็นโทนสีดำเข้มขรึมดูแพง */
+.product-card {
+  background-color: #1e1e1e;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  border: 1px solid #2e2e2e;
+}
+
+/* เอฟเฟกต์เวลาเมาส์ชี้ไปที่การ์ด */
+.product-card:hover {
+  transform: translateY(-8px);
+  border-color: #fbbf24; /* ขอบจะเปลี่ยนเป็นสีทองเวลาส่อง */
+  box-shadow: 0 10px 25px rgba(251, 191, 36, 0.15);
+}
+
+.product-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 1px solid #2e2e2e;
+}
+
+.product-info {
+  padding: 22px;
+}
+
+/* ชนิดป้ายแท็กเสื้อผ้า/รองเท้า */
+.product-type {
+  background-color: #2d2d2d;
+  color: #fbbf24;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.product-info h3 {
+  margin: 14px 0 8px 0;
+  color: #ffffff;
+  font-size: 1.2rem;
+}
+
+/* แสดงราคาสีทองเด่นชัด */
+.price {
+  margin: 0 0 12px 0;
+  color: #fbbf24;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.desc {
+  color: #a3a3a3;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  height: 50px;
+  overflow: hidden;
+}
+
+.card-divider {
+  border: 0;
+  border-top: 1px solid #2e2e2e;
+  margin: 18px 0;
+}
+
+/* สไตล์ข้อความสต็อก */
+.stock-text {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  margin: 0 0 16px 0;
+}
+
+.stock-text b {
+  color: #38bdf8; /* ตัวเลขสต็อกสีฟ้าสว่างเห็นง่าย */
+}
+
+.badge-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* ข้อ 6: ป้ายข้อความ "พร้อมขาย" โทนนีออนเขียว */
+.status-ready {
+  color: #4ade80;
+  background-color: rgba(74, 222, 128, 0.1);
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+/* ข้อ 7: ป้ายข้อความ "สินค้าขายดี" โทนนีออนส้มทอง */
+.badge-bestseller {
+  color: #fbbf24;
+  background-color: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
